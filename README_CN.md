@@ -19,7 +19,7 @@ This repository is used to store download links for firmware.
 | Astra mini Pro      | [Astra mini Pro](https://github.com/orbbec/OrbbecFirmware/releases/tag/Astra-Mini-Pro) |    v2.0.03       |
 | Astra mini S Pro       | [Astra mini S Pro](https://github.com/orbbec/OrbbecFirmware/releases/tag/Astra-Mini-S-Pro) |    v2.0.03       |
 | Gemini 340 series       | [Gemini 340 series Firmware](https://github.com/orbbec/OrbbecFirmware/releases/tag/Gemini340-Firmware) |    v1.9.03       |
-| DaBai DCW2      | [DaBai DCW2]() |    v2.0.11       |
+| DaBai DCW2      | [DaBai DCW2](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiDCW2) |    v2.0.11       |
 | DaBai DW2       | [DaBai DW2]() |    v2.0.11       |
 | DaBai MaxPro      | [DaBai MaxPro ]() |    v2.0.4       |
 | DaBai Max       | [DaBai Max ]() |    v2.0.10       |
