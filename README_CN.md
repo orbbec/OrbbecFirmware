@@ -22,7 +22,7 @@ This repository is used to store download links for firmware.
 | DaBai DCW2      | [DaBai DCW2](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiDCW2) |    v2.0.11       |
 | DaBai DW2       | [DaBai DW2](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiDW2) |    v2.0.11       |
 | DaBai MaxPro      | [DaBai MaxPro ](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiMaxPro) |    v2.0.4       |
-| DaBai Max       | [DaBai Max ]() |    v2.0.10       |
+| DaBai Max       | [DaBai Max ](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiMax) |    v2.0.10       |
 
 
 
