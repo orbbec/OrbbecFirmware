@@ -21,7 +21,7 @@ This repository is used to store download links for firmware.
 | Gemini 340 series       | [Gemini 340 series Firmware](https://github.com/orbbec/OrbbecFirmware/releases/tag/Gemini340-Firmware) |    v1.9.03       |
 | DaBai DCW2      | [DaBai DCW2](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiDCW2) |    v2.0.11       |
 | DaBai DW2       | [DaBai DW2](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiDW2) |    v2.0.11       |
-| DaBai MaxPro      | [DaBai MaxPro ]() |    v2.0.4       |
+| DaBai MaxPro      | [DaBai MaxPro ](https://gitee.com/orbbecdeveloper/OrbbecFirmware/releases/tag/DabaiMaxPro) |    v2.0.4       |
 | DaBai Max       | [DaBai Max ]() |    v2.0.10       |
 
 
